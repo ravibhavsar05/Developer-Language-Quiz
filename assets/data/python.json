@@ -1,0 +1,352 @@
+[
+  {
+    "question": "What is the correct syntax to output 'Hello World' in Python?",
+    "options": [
+      "print('Hello World')",
+      "echo('Hello World')",
+      "p('Hello World')",
+      "printf('Hello World')"
+    ],
+    "answer": "print('Hello World')"
+  },
+  {
+    "question": "How do you insert comments in Python code?",
+    "options": [
+      "// This is a comment",
+      "# This is a comment",
+      "/* This is a comment */",
+      "<!-- This is a comment -->"
+    ],
+    "answer": "# This is a comment"
+  },
+  {
+    "question": "Which of the following is NOT a valid variable name in Python?",
+    "options": [
+      "my_var",
+      "myVar",
+      "_myvar",
+      "2myvar"
+    ],
+    "answer": "2myvar"
+  },
+  {
+    "question": "Which data type is used to represent an ordered, mutable sequence in Python?",
+    "options": [
+      "List",
+      "Tuple",
+      "Set",
+      "Dictionary"
+    ],
+    "answer": "List"
+  },
+  {
+    "question": "How do you create a variable with the numeric value 5 in Python?",
+    "options": [
+      "x = 5",
+      "int x = 5",
+      "x = int(5)",
+      "Both x = 5 and x = int(5) are correct"
+    ],
+    "answer": "Both x = 5 and x = int(5) are correct"
+  },
+  {
+    "question": "What is the correct file extension for Python files?",
+    "options": [
+      ".pt",
+      ".py",
+      ".pyt",
+      ".pyw"
+    ],
+    "answer": ".py"
+  },
+  {
+    "question": "How do you create a function in Python?",
+    "options": [
+      "def myFunction():",
+      "create myFunction():",
+      "function myFunction():",
+      "func myFunction():"
+    ],
+    "answer": "def myFunction():"
+  },
+  {
+    "question": "What is the correct way to call a function named 'my_func' in Python?",
+    "options": [
+      "call my_func()",
+      "my_func()",
+      "my_func",
+      "execute my_func()"
+    ],
+    "answer": "my_func()"
+  },
+  {
+    "question": "Which statement is used to stop a loop in Python?",
+    "options": [
+      "exit",
+      "stop",
+      "break",
+      "return"
+    ],
+    "answer": "break"
+  },
+  {
+    "question": "Which collection is ordered, unchangeable, and allows duplicate members?",
+    "options": [
+      "List",
+      "Tuple",
+      "Set",
+      "Dictionary"
+    ],
+    "answer": "Tuple"
+  },
+  {
+    "question": "Which collection does NOT allow duplicate members in Python?",
+    "options": [
+      "List",
+      "Tuple",
+      "Set",
+      "None of the above"
+    ],
+    "answer": "Set"
+  },
+  {
+    "question": "How do you start writing a 'while' loop in Python?",
+    "options": [
+      "while x > y:",
+      "while x > y {",
+      "while (x > y)",
+      "while x > y do:"
+    ],
+    "answer": "while x > y:"
+  },
+  {
+    "question": "How do you start writing a 'for' loop in Python?",
+    "options": [
+      "for x in y:",
+      "for x to y:",
+      "for each x in y:",
+      "for (x = 0; x < y; x++)"
+    ],
+    "answer": "for x in y:"
+  },
+  {
+    "question": "How do you return a value from a function in Python?",
+    "options": [
+      "return x",
+      "output x",
+      "send x",
+      "exit x"
+    ],
+    "answer": "return x"
+  },
+  {
+    "question": "What is a correct syntax to import a module named 'math' in Python?",
+    "options": [
+      "import math",
+      "using math",
+      "include math",
+      "require math"
+    ],
+    "answer": "import math"
+  },
+  {
+    "question": "Which method can be used to remove any whitespace from both the beginning and the end of a string?",
+    "options": [
+      "strip()",
+      "trim()",
+      "len()",
+      "replace()"
+    ],
+    "answer": "strip()"
+  },
+  {
+    "question": "Which method is used to convert all characters in a string to uppercase in Python?",
+    "options": [
+      "upper()",
+      "uppercase()",
+      "toUpper()",
+      "capitalize()"
+    ],
+    "answer": "upper()"
+  },
+  {
+    "question": "Which operator is used to multiply numbers in Python?",
+    "options": [
+      "*",
+      "x",
+      "#",
+      "%"
+    ],
+    "answer": "*"
+  },
+  {
+    "question": "Which operator is used for exponentiation (power) in Python?",
+    "options": [
+      "^",
+      "**",
+      "pow",
+      "xs"
+    ],
+    "answer": "**"
+  },
+  {
+    "question": "How do you write 'x is not equal to y' in Python?",
+    "options": [
+      "x <> y",
+      "x != y",
+      "x not y",
+      "x !== y"
+    ],
+    "answer": "x != y"
+  },
+  {
+    "question": "What does a dictionary in Python consist of?",
+    "options": [
+      "Key-Value pairs",
+      "Index-Value pairs",
+      "Lists of tuples",
+      "None of the above"
+    ],
+    "answer": "Key-Value pairs"
+  },
+  {
+    "question": "Which of these is a Python lambda function?",
+    "options": [
+      "An anonymous single-expression function",
+      "A recursive function",
+      "A generator function",
+      "A constructor function"
+    ],
+    "answer": "An anonymous single-expression function"
+  },
+  {
+    "question": "What is the value of the expression `bool('False')` in Python?",
+    "options": [
+      "True",
+      "False",
+      "None",
+      "Error"
+    ],
+    "answer": "True"
+  },
+  {
+    "question": "How do you add an element to the end of a list in Python?",
+    "options": [
+      "add()",
+      "append()",
+      "push()",
+      "insert()"
+    ],
+    "answer": "append()"
+  },
+  {
+    "question": "Which of the following creates a new list from an existing list using a compact syntax?",
+    "options": [
+      "List Comprehension",
+      "List Mapping",
+      "List Slicing",
+      "List Filtering"
+    ],
+    "answer": "List Comprehension"
+  },
+  {
+    "question": "Which keyword is used to handle exceptions in Python?",
+    "options": [
+      "try",
+      "except",
+      "catch",
+      "throw"
+    ],
+    "answer": "except"
+  },
+  {
+    "question": "In Python, which block of a try-except statement is executed no matter what?",
+    "options": [
+      "finally",
+      "else",
+      "except",
+      "always"
+    ],
+    "answer": "finally"
+  },
+  {
+    "question": "What is the default keyword used to represent the instance of the class inside class methods?",
+    "options": [
+      "self",
+      "this",
+      "instance",
+      "object"
+    ],
+    "answer": "self"
+  },
+  {
+    "question": "Which module in Python is used for parsing JSON data?",
+    "options": [
+      "json",
+      "xml",
+      "parse",
+      "serialize"
+    ],
+    "answer": "json"
+  },
+  {
+    "question": "Which method is used to get the length of a list in Python?",
+    "options": [
+      "len()",
+      "length()",
+      "size()",
+      "count()"
+    ],
+    "answer": "len()"
+  },
+  {
+    "question": "Which function is used to convert a string representation of a float to a float data type?",
+    "options": [
+      "float()",
+      "double()",
+      "parse()",
+      "convert()"
+    ],
+    "answer": "float()"
+  },
+  {
+    "question": "Which operator is used for integer division (floor division) in Python?",
+    "options": [
+      "//",
+      "/",
+      "%",
+      "div"
+    ],
+    "answer": "//"
+  },
+  {
+    "question": "How do you create an empty set in Python?",
+    "options": [
+      "s = set()",
+      "s = {}",
+      "s = []",
+      "s = set([])"
+    ],
+    "answer": "s = set()"
+  },
+  {
+    "question": "Which keyword is used to define a class in Python?",
+    "options": [
+      "class",
+      "struct",
+      "object",
+      "define"
+    ],
+    "answer": "class"
+  },
+  {
+    "question": "What function is used to prompt the user for input in Python 3?",
+    "options": [
+      "input()",
+      "raw_input()",
+      "get()",
+      "prompt()"
+    ],
+    "answer": "input()"
+  }
+]

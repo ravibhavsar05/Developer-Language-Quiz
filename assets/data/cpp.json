@@ -1,0 +1,352 @@
+[
+  {
+    "question": "What is a correct syntax to output 'Hello World' in C++?",
+    "options": [
+      "std::cout << \"Hello World\";",
+      "print(\"Hello World\");",
+      "System.out.println(\"Hello World\");",
+      "cout << \"Hello World\";"
+    ],
+    "answer": "std::cout << \"Hello World\";"
+  },
+  {
+    "question": "C++ is an extension of which language?",
+    "options": [
+      "C",
+      "C#",
+      "Java",
+      "Python"
+    ],
+    "answer": "C"
+  },
+  {
+    "question": "How do you insert comments in C++ code?",
+    "options": [
+      "// This is a comment",
+      "# This is a comment",
+      "/* This is a comment */",
+      "Both // and /* */ are correct"
+    ],
+    "answer": "Both // and /* */ are correct"
+  },
+  {
+    "question": "Which data type is used to create a variable that stores text in C++?",
+    "options": [
+      "string",
+      "String",
+      "txt",
+      "char"
+    ],
+    "answer": "string"
+  },
+  {
+    "question": "How do you create a variable with the numeric value 5 in C++?",
+    "options": [
+      "int x = 5;",
+      "num x = 5;",
+      "double x = 5;",
+      "x = 5;"
+    ],
+    "answer": "int x = 5;"
+  },
+  {
+    "question": "Which operator is used to input data from the user in C++ (cin)?",
+    "options": [
+      ">>",
+      "<<",
+      ">",
+      "<"
+    ],
+    "answer": ">>"
+  },
+  {
+    "question": "Which operator is used to output data in C++ (cout)?",
+    "options": [
+      "<<",
+      ">>",
+      "<",
+      ">"
+    ],
+    "answer": "<<"
+  },
+  {
+    "question": "To declare an array in C++, define the variable type with what characters?",
+    "options": [
+      "[]",
+      "()",
+      "{}",
+      "<>"
+    ],
+    "answer": "[]"
+  },
+  {
+    "question": "How do you start writing an IF statement in C++?",
+    "options": [
+      "if (x > y)",
+      "if x > y then",
+      "if x > y",
+      "if (x > y) then"
+    ],
+    "answer": "if (x > y)"
+  },
+  {
+    "question": "Which keyword is used to create a class in C++?",
+    "options": [
+      "class",
+      "className",
+      "struct",
+      "object"
+    ],
+    "answer": "class"
+  },
+  {
+    "question": "How do you create a reference variable of 'x' in C++?",
+    "options": [
+      "int &ref = x;",
+      "int *ref = x;",
+      "int ref = &x;",
+      "int ref = x;"
+    ],
+    "answer": "int &ref = x;"
+  },
+  {
+    "question": "How do you create a pointer variable containing the memory address of 'x'?",
+    "options": [
+      "int *ptr = &x;",
+      "int ptr = *x;",
+      "int &ptr = x;",
+      "int ptr = &x;"
+    ],
+    "answer": "int *ptr = &x;"
+  },
+  {
+    "question": "Which keyword is used to import headers in C++?",
+    "options": [
+      "#include",
+      "import",
+      "using",
+      "include"
+    ],
+    "answer": "#include"
+  },
+  {
+    "question": "What is the header file for standard input/output streams in C++?",
+    "options": [
+      "<iostream>",
+      "<stdio.h>",
+      "<conio.h>",
+      "<stream>"
+    ],
+    "answer": "<iostream>"
+  },
+  {
+    "question": "What is the default access specifier for class members in C++?",
+    "options": [
+      "private",
+      "public",
+      "protected",
+      "friend"
+    ],
+    "answer": "private"
+  },
+  {
+    "question": "What is the default access specifier for struct members in C++?",
+    "options": [
+      "public",
+      "private",
+      "protected",
+      "internal"
+    ],
+    "answer": "public"
+  },
+  {
+    "question": "How do you free memory allocated dynamically with 'new' in C++?",
+    "options": [
+      "delete",
+      "free",
+      "remove",
+      "destruct"
+    ],
+    "answer": "delete"
+  },
+  {
+    "question": "Which C++ function is used to return the size of a variable in bytes?",
+    "options": [
+      "sizeof()",
+      "size()",
+      "length()",
+      "capacity()"
+    ],
+    "answer": "sizeof()"
+  },
+  {
+    "question": "What does a C++ constructor do?",
+    "options": [
+      "Initializes objects of a class",
+      "Deallocates memory",
+      "Copies code files",
+      "Executes standard library operations"
+    ],
+    "answer": "Initializes objects of a class"
+  },
+  {
+    "question": "What is the symbol of a destructor in C++?",
+    "options": [
+      "~",
+      "!",
+      "@",
+      "#"
+    ],
+    "answer": "~"
+  },
+  {
+    "question": "Which STL container represents a dynamic array in C++?",
+    "options": [
+      "std::vector",
+      "std::list",
+      "std::array",
+      "std::deque"
+    ],
+    "answer": "std::vector"
+  },
+  {
+    "question": "What is the correct file extension for C++ source files?",
+    "options": [
+      ".cpp",
+      ".c",
+      ".h",
+      ".cxx"
+    ],
+    "answer": ".cpp"
+  },
+  {
+    "question": "Which C++ keyword is used to define a type alias?",
+    "options": [
+      "typedef",
+      "alias",
+      "define",
+      "using"
+    ],
+    "answer": "typedef"
+  },
+  {
+    "question": "Which operator is used to access class members using a pointer to the object in C++?",
+    "options": [
+      "->",
+      ".",
+      "*",
+      "&"
+    ],
+    "answer": "->"
+  },
+  {
+    "question": "Which keyword is used to declare that a function can be overridden in derived classes?",
+    "options": [
+      "virtual",
+      "override",
+      "abstract",
+      "polymorphic"
+    ],
+    "answer": "virtual"
+  },
+  {
+    "question": "What does standard stream 'std::cerr' represent?",
+    "options": [
+      "Standard error stream",
+      "Standard input stream",
+      "Standard output stream",
+      "Standard log stream"
+    ],
+    "answer": "Standard error stream"
+  },
+  {
+    "question": "What does 'namespace' solve in C++?",
+    "options": [
+      "Name collisions between libraries",
+      "Memory leaks",
+      "Slow compilation",
+      "Thread deadlocks"
+    ],
+    "answer": "Name collisions between libraries"
+  },
+  {
+    "question": "Which statement can be used to insert a new line in standard output?",
+    "options": [
+      "std::endl",
+      "\\n",
+      "Both std::endl and \\n are correct",
+      "None of the above"
+    ],
+    "answer": "Both std::endl and \\n are correct"
+  },
+  {
+    "question": "What is a pure virtual function?",
+    "options": [
+      "A virtual function equated to 0",
+      "A function with no arguments",
+      "A virtual function returning void",
+      "A function inside a struct"
+    ],
+    "answer": "A virtual function equated to 0"
+  },
+  {
+    "question": "Which keyword is used to handle exceptions in C++?",
+    "options": [
+      "catch",
+      "try",
+      "throw",
+      "All of the above"
+    ],
+    "answer": "All of the above"
+  },
+  {
+    "question": "Which class is the base class for all C++ standard exceptions?",
+    "options": [
+      "std::exception",
+      "std::error",
+      "std::runtime_error",
+      "std::bad_cast"
+    ],
+    "answer": "std::exception"
+  },
+  {
+    "question": "What does C++ stand for?",
+    "options": [
+      "Increment of C",
+      "Class C Plus",
+      "Common Plus Plus",
+      "None of the above"
+    ],
+    "answer": "Increment of C"
+  },
+  {
+    "question": "Which C++ standard library header is used for string stream operations?",
+    "options": [
+      "<sstream>",
+      "<string>",
+      "<iostream>",
+      "<fstream>"
+    ],
+    "answer": "<sstream>"
+  },
+  {
+    "question": "What is the return type of the main function in C++?",
+    "options": [
+      "int",
+      "void",
+      "float",
+      "char"
+    ],
+    "answer": "int"
+  },
+  {
+    "question": "Which STL container stores unique key-value pairs sorted by key?",
+    "options": [
+      "std::map",
+      "std::unordered_map",
+      "std::set",
+      "std::vector"
+    ],
+    "answer": "std::map"
+  }
+]

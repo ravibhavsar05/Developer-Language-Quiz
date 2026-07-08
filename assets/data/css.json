@@ -1,0 +1,352 @@
+[
+  {
+    "question": "What does CSS stand for?",
+    "options": [
+      "Cascading Style Sheets",
+      "Creative Style Sheets",
+      "Computer Style Sheets",
+      "Colorful Style Sheets"
+    ],
+    "answer": "Cascading Style Sheets"
+  },
+  {
+    "question": "What is the correct HTML for referring to an external style sheet?",
+    "options": [
+      "<link rel='stylesheet' type='text/css' href='mystyle.css'>",
+      "<style src='mystyle.css'>",
+      "<stylesheet>mystyle.css</stylesheet>",
+      "<link href='mystyle.css' type='css'>"
+    ],
+    "answer": "<link rel='stylesheet' type='text/css' href='mystyle.css'>"
+  },
+  {
+    "question": "Where in an HTML document is the correct place to refer to an external style sheet?",
+    "options": [
+      "In the <head> section",
+      "In the <body> section",
+      "At the end of the document",
+      "Anywhere is fine"
+    ],
+    "answer": "In the <head> section"
+  },
+  {
+    "question": "Which HTML tag is used to define an internal style sheet?",
+    "options": [
+      "<style>",
+      "<css>",
+      "<script>",
+      "<internal>"
+    ],
+    "answer": "<style>"
+  },
+  {
+    "question": "Which HTML attribute is used to define inline styles?",
+    "options": [
+      "style",
+      "class",
+      "styles",
+      "font"
+    ],
+    "answer": "style"
+  },
+  {
+    "question": "Which is the correct CSS syntax?",
+    "options": [
+      "body {color: black;}",
+      "body:color=black;",
+      "{body;color:black;}",
+      "{body:color=black;}"
+    ],
+    "answer": "body {color: black;}"
+  },
+  {
+    "question": "How do you insert a comment in a CSS file?",
+    "options": [
+      "/* this is a comment */",
+      "// this is a comment",
+      "' this is a comment",
+      "// this is a comment //"
+    ],
+    "answer": "/* this is a comment */"
+  },
+  {
+    "question": "Which property is used to change the background color of an element in CSS?",
+    "options": [
+      "background-color",
+      "color",
+      "bgcolor",
+      "background-bg"
+    ],
+    "answer": "background-color"
+  },
+  {
+    "question": "How do you add a background color for all <h1> elements in CSS?",
+    "options": [
+      "h1 {background-color:#FFFFFF;}",
+      "h1.all {background-color:#FFFFFF;}",
+      "all.h1 {background-color:#FFFFFF;}",
+      "h1 {bg-color:#FFFFFF;}"
+    ],
+    "answer": "h1 {background-color:#FFFFFF;}"
+  },
+  {
+    "question": "Which CSS property is used to change the text color of an element?",
+    "options": [
+      "color",
+      "text-color",
+      "font-color",
+      "fgcolor"
+    ],
+    "answer": "color"
+  },
+  {
+    "question": "Which CSS property controls the text size?",
+    "options": [
+      "font-size",
+      "text-size",
+      "font-style",
+      "size"
+    ],
+    "answer": "font-size"
+  },
+  {
+    "question": "What is the correct CSS syntax to make all the <p> elements bold?",
+    "options": [
+      "p {font-weight:bold;}",
+      "p {font-style:bold;}",
+      "p {text-size:bold;}",
+      "p {font:bold;}"
+    ],
+    "answer": "p {font-weight:bold;}"
+  },
+  {
+    "question": "How do you display hyperlinks without an underline in CSS?",
+    "options": [
+      "a {text-decoration:none;}",
+      "a {text-decoration:no-underline;}",
+      "a {underline:none;}",
+      "a {text-style:none;}"
+    ],
+    "answer": "a {text-decoration:none;}"
+  },
+  {
+    "question": "How do you make each word in a text start with a capital letter in CSS?",
+    "options": [
+      "text-transform:capitalize",
+      "text-transform:uppercase",
+      "text-style:capitalize",
+      "font-transform:capitalize"
+    ],
+    "answer": "text-transform:capitalize"
+  },
+  {
+    "question": "Which property is used to change the font of an element?",
+    "options": [
+      "font-family",
+      "font-type",
+      "font-style",
+      "typeface"
+    ],
+    "answer": "font-family"
+  },
+  {
+    "question": "How do you make the text bold in CSS?",
+    "options": [
+      "font-weight:bold",
+      "font:bold",
+      "style:bold",
+      "text-weight:bold"
+    ],
+    "answer": "font-weight:bold"
+  },
+  {
+    "question": "How do you display a border like this: Top border = 10px, Bottom border = 5px, Left border = 20px, Right border = 1px?",
+    "options": [
+      "border-width:10px 1px 5px 20px;",
+      "border-width:10px 20px 5px 1px;",
+      "border-width:10px 5px 20px 1px;",
+      "border-width:10px 1px 20px 5px;"
+    ],
+    "answer": "border-width:10px 1px 5px 20px;"
+  },
+  {
+    "question": "Which property is used to change the left margin of an element in CSS?",
+    "options": [
+      "margin-left",
+      "padding-left",
+      "indent-left",
+      "margin-left-width"
+    ],
+    "answer": "margin-left"
+  },
+  {
+    "question": "To write values for margin in clockwise order starting from Top, what is correct?",
+    "options": [
+      "margin: top right bottom left;",
+      "margin: top left bottom right;",
+      "margin: top bottom left right;",
+      "margin: left right top bottom;"
+    ],
+    "answer": "margin: top right bottom left;"
+  },
+  {
+    "question": "In CSS, what is the correct selector for selecting elements with class name 'test'?",
+    "options": [
+      ".test",
+      "#test",
+      "*test",
+      "test"
+    ],
+    "answer": ".test"
+  },
+  {
+    "question": "In CSS, what is the correct selector for selecting an element with ID name 'test'?",
+    "options": [
+      "#test",
+      ".test",
+      "test",
+      "*test"
+    ],
+    "answer": "#test"
+  },
+  {
+    "question": "How do you select all p elements inside a div element in CSS?",
+    "options": [
+      "div p",
+      "div.p",
+      "div + p",
+      "div > p"
+    ],
+    "answer": "div p"
+  },
+  {
+    "question": "What is the default value of the position property in CSS?",
+    "options": [
+      "static",
+      "relative",
+      "absolute",
+      "fixed"
+    ],
+    "answer": "static"
+  },
+  {
+    "question": "Which CSS property is used to align content in flexbox containers along the main axis?",
+    "options": [
+      "justify-content",
+      "align-items",
+      "align-content",
+      "flex-direction"
+    ],
+    "answer": "justify-content"
+  },
+  {
+    "question": "Which CSS property is used to align content in flexbox containers along the cross axis?",
+    "options": [
+      "align-items",
+      "justify-content",
+      "align-content",
+      "flex-wrap"
+    ],
+    "answer": "align-items"
+  },
+  {
+    "question": "What is the Z-index property in CSS used for?",
+    "options": [
+      "Specifies the stack order of an element",
+      "Sets the zoom level of an element",
+      "Defines the 3D rotation along the Z axis",
+      "None of the above"
+    ],
+    "answer": "Specifies the stack order of an element"
+  },
+  {
+    "question": "How do you add rounded corners to an element in CSS?",
+    "options": [
+      "border-radius",
+      "border-round",
+      "corner-radius",
+      "border-corners"
+    ],
+    "answer": "border-radius"
+  },
+  {
+    "question": "Which CSS property is used to create space inside the border of an element?",
+    "options": [
+      "padding",
+      "margin",
+      "border-spacing",
+      "outline"
+    ],
+    "answer": "padding"
+  },
+  {
+    "question": "Which CSS property is used to create space outside the border of an element?",
+    "options": [
+      "margin",
+      "padding",
+      "border-spacing",
+      "outline"
+    ],
+    "answer": "margin"
+  },
+  {
+    "question": "How do you make a list that lists its items horizontally in CSS?",
+    "options": [
+      "display:inline",
+      "display:block",
+      "list-style-type:horizontal",
+      "list-direction:horizontal"
+    ],
+    "answer": "display:inline"
+  },
+  {
+    "question": "Which CSS property defines the space between cells in a table?",
+    "options": [
+      "border-spacing",
+      "border-collapse",
+      "cell-spacing",
+      "margin"
+    ],
+    "answer": "border-spacing"
+  },
+  {
+    "question": "How do you make a CSS transition effect last for 2 seconds?",
+    "options": [
+      "transition-duration: 2s;",
+      "transition-delay: 2s;",
+      "transition-time: 2s;",
+      "transition-period: 2s;"
+    ],
+    "answer": "transition-duration: 2s;"
+  },
+  {
+    "question": "Which selector matches any element that is currently hovered by the user's pointer?",
+    "options": [
+      ":hover",
+      ":active",
+      ":focus",
+      ":visited"
+    ],
+    "answer": ":hover"
+  },
+  {
+    "question": "Which CSS selector matches the first child element of its parent?",
+    "options": [
+      ":first-child",
+      ":first",
+      ":child(1)",
+      ":nth-child(0)"
+    ],
+    "answer": ":first-child"
+  },
+  {
+    "question": "What is the correct CSS unit representing 1% of the width of the viewport?",
+    "options": [
+      "vw",
+      "vh",
+      "rem",
+      "em"
+    ],
+    "answer": "vw"
+  }
+]

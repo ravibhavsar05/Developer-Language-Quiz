@@ -1,0 +1,350 @@
+[
+  {
+    "question": "What is a correct syntax to output 'Hello World' in Java?",
+    "options": [
+      "System.out.println(\"Hello World\");",
+      "Console.WriteLine(\"Hello World\");",
+      "print(\"Hello World\");",
+      "System.print(\"Hello World\");"
+    ],
+    "answer": "System.out.println(\"Hello World\");"
+  },
+  {
+    "question": "Java is short for 'JavaScript'. True or False?",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": "False"
+  },
+  {
+    "question": "How do you insert comments in Java code?",
+    "options": [
+      "// This is a comment",
+      "# This is a comment",
+      "/* This is a comment",
+      "<!-- This is a comment -->"
+    ],
+    "answer": "// This is a comment"
+  },
+  {
+    "question": "Which data type is used to create a variable that should store text in Java?",
+    "options": [
+      "String",
+      "txt",
+      "StringVal",
+      "char"
+    ],
+    "answer": "String"
+  },
+  {
+    "question": "How do you create a variable with the numeric value 5 in Java?",
+    "options": [
+      "int x = 5;",
+      "num x = 5;",
+      "float x = 5;",
+      "x = 5;"
+    ],
+    "answer": "int x = 5;"
+  },
+  {
+    "question": "How do you create a variable with the floating point number 2.8 in Java?",
+    "options": [
+      "float x = 2.8f;",
+      "double x = 2.8;",
+      "Both float x = 2.8f; and double x = 2.8; are correct",
+      "int x = 2.8;"
+    ],
+    "answer": "Both float x = 2.8f; and double x = 2.8; are correct"
+  },
+  {
+    "question": "Which method can be used to find the length of a String in Java?",
+    "options": [
+      "length()",
+      "getSize()",
+      "len()",
+      "getLength()"
+    ],
+    "answer": "length()"
+  },
+  {
+    "question": "Which operator is used to compare two values in Java?",
+    "options": [
+      "==",
+      "=",
+      "equals",
+      "<>"
+    ],
+    "answer": "=="
+  },
+  {
+    "question": "To declare an array in Java, define the variable type with what characters?",
+    "options": [
+      "[]",
+      "()",
+      "{}",
+      "<>"
+    ],
+    "answer": "[]"
+  },
+  {
+    "question": "How do you create a method in Java?",
+    "options": [
+      "myMethod()",
+      "static void myMethod()",
+      "create myMethod()",
+      "void:myMethod()"
+    ],
+    "answer": "static void myMethod()"
+  },
+  {
+    "question": "How do you call a method in Java?",
+    "options": [
+      "myMethod();",
+      "call myMethod();",
+      "myMethod.call();",
+      "execute myMethod();"
+    ],
+    "answer": "myMethod();"
+  },
+  {
+    "question": "Which keyword is used to create a class in Java?",
+    "options": [
+      "class",
+      "className",
+      "struct",
+      "new class"
+    ],
+    "answer": "class"
+  },
+  {
+    "question": "What is the correct syntax to inherit class A from class B in Java?",
+    "options": [
+      "class A extends B",
+      "class A inherits B",
+      "class A implements B",
+      "class A : B"
+    ],
+    "answer": "class A extends B"
+  },
+  {
+    "question": "Which keyword is used to import a package in Java?",
+    "options": [
+      "import",
+      "using",
+      "include",
+      "package"
+    ],
+    "answer": "import"
+  },
+  {
+    "question": "What is the starting index of an array in Java?",
+    "options": [
+      "0",
+      "1",
+      "-1",
+      "Depends on definition"
+    ],
+    "answer": "0"
+  },
+  {
+    "question": "Which access modifier makes code accessible only within the declared class in Java?",
+    "options": [
+      "private",
+      "public",
+      "protected",
+      "default"
+    ],
+    "answer": "private"
+  },
+  {
+    "question": "Which access modifier makes code accessible to all classes in Java?",
+    "options": [
+      "public",
+      "private",
+      "protected",
+      "package-private"
+    ],
+    "answer": "public"
+  },
+  {
+    "question": "How do you start writing an IF statement in Java?",
+    "options": [
+      "if (x > y)",
+      "if x > y then",
+      "if x > y",
+      "if (x > y) then"
+    ],
+    "answer": "if (x > y)"
+  },
+  {
+    "question": "How do you write a WHILE loop in Java?",
+    "options": [
+      "while (x > y)",
+      "while x > y",
+      "while x > y do",
+      "loop while (x > y)"
+    ],
+    "answer": "while (x > y)"
+  },
+  {
+    "question": "Which loop is guaranteed to execute at least once in Java?",
+    "options": [
+      "do-while loop",
+      "while loop",
+      "for loop",
+      "foreach loop"
+    ],
+    "answer": "do-while loop"
+  },
+  {
+    "question": "Which keyword is used to create an instance of a class in Java?",
+    "options": [
+      "new",
+      "create",
+      "instantiate",
+      "make"
+    ],
+    "answer": "new"
+  },
+  {
+    "question": "Which method is the entry point of any Java application?",
+    "options": [
+      "public static void main(String[] args)",
+      "public void main(String args)",
+      "main()",
+      "public static main()"
+    ],
+    "answer": "public static void main(String[] args)"
+  },
+  {
+    "question": "What is the size of an int data type in Java?",
+    "options": [
+      "4 bytes",
+      "2 bytes",
+      "8 bytes",
+      "1 byte"
+    ],
+    "answer": "4 bytes"
+  },
+  {
+    "question": "Which data type in Java is used to store true/false values?",
+    "options": [
+      "boolean",
+      "bool",
+      "BooleanVal",
+      "bit"
+    ],
+    "answer": "boolean"
+  },
+  {
+    "question": "Which keyword is used to define a constant in Java?",
+    "options": [
+      "final",
+      "const",
+      "static",
+      "constant"
+    ],
+    "answer": "final"
+  },
+  {
+    "question": "How do you represent a block of code in Java?",
+    "options": [
+      "With curly braces {}",
+      "With indentation",
+      "With begin and end tags",
+      "With parenthesis ()"
+    ],
+    "answer": "With curly braces {}"
+  },
+  {
+    "question": "Which package is automatically imported into every Java program?",
+    "options": [
+      "java.lang",
+      "java.util",
+      "java.io",
+      "java.net"
+    ],
+    "answer": "java.lang"
+  },
+  {
+    "question": "Which exception is thrown when dividing an integer by zero in Java?",
+    "options": [
+      "ArithmeticException",
+      "DivisionByZeroException",
+      "IllegalArgumentException",
+      "RuntimeException"
+    ],
+    "answer": "ArithmeticException"
+  },
+  {
+    "question": "Which collection class implements a dynamic size array in Java?",
+    "options": [
+      "ArrayList",
+      "Vector",
+      "LinkedList",
+      "Array"
+    ],
+    "answer": "ArrayList"
+  },
+  {
+    "question": "Which keyword refers to the superclass (parent class) of the current object in Java?",
+    "options": [
+      "super",
+      "parent",
+      "this",
+      "base"
+    ],
+    "answer": "super"
+  },
+  {
+    "question": "Which keyword is used to implement an interface in Java?",
+    "options": [
+      "implements",
+      "extends",
+      "inherits",
+      "using"
+    ],
+    "answer": "implements"
+  },
+  {
+    "question": "What is the return type of a constructor method in Java?",
+    "options": [
+      "No return type, not even void",
+      "void",
+      "The class type",
+      "Object"
+    ],
+    "answer": "No return type, not even void"
+  },
+  {
+    "question": "Which keyword prevents a method from being overridden by subclasses in Java?",
+    "options": [
+      "final",
+      "static",
+      "private",
+      "abstract"
+    ],
+    "answer": "final"
+  },
+  {
+    "question": "Which class is the root of the class hierarchy in Java?",
+    "options": [
+      "Object",
+      "Class",
+      "System",
+      "String"
+    ],
+    "answer": "Object"
+  },
+  {
+    "question": "What will `System.out.println(10 + 20 + \"Java\")` print?",
+    "options": [
+      "30Java",
+      "1020Java",
+      "Java30",
+      "Java1020"
+    ],
+    "answer": "30Java"
+  }
+]

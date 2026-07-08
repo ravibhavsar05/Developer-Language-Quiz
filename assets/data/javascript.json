@@ -1,0 +1,352 @@
+[
+  {
+    "question": "Inside which HTML element do we put JavaScript?",
+    "options": [
+      "<script>",
+      "<javascript>",
+      "<js>",
+      "<scripting>"
+    ],
+    "answer": "<script>"
+  },
+  {
+    "question": "What is the correct syntax for referring to an external script called 'xxx.js'?",
+    "options": [
+      "<script src='xxx.js'>",
+      "<script href='xxx.js'>",
+      "<script name='xxx.js'>",
+      "<script link='xxx.js'>"
+    ],
+    "answer": "<script src='xxx.js'>"
+  },
+  {
+    "question": "How do you write 'Hello World' in an alert box in JavaScript?",
+    "options": [
+      "alertBox('Hello World');",
+      "msg('Hello World');",
+      "alert('Hello World');",
+      "msgBox('Hello World');"
+    ],
+    "answer": "alert('Hello World');"
+  },
+  {
+    "question": "How do you create a function in JavaScript?",
+    "options": [
+      "function myFunction()",
+      "function:myFunction()",
+      "function = myFunction()",
+      "def myFunction()"
+    ],
+    "answer": "function myFunction()"
+  },
+  {
+    "question": "How do you call a function named 'myFunction'?",
+    "options": [
+      "myFunction()",
+      "call myFunction()",
+      "call function myFunction()",
+      "execute myFunction()"
+    ],
+    "answer": "myFunction()"
+  },
+  {
+    "question": "How to write an IF statement in JavaScript?",
+    "options": [
+      "if i = 5 then",
+      "if i == 5 then",
+      "if (i == 5)",
+      "if i = 5"
+    ],
+    "answer": "if (i == 5)"
+  },
+  {
+    "question": "How to write an IF statement for executing some code if 'i' is NOT equal to 5?",
+    "options": [
+      "if (i <> 5)",
+      "if i != 5 then",
+      "if (i != 5)",
+      "if (i !=== 5)"
+    ],
+    "answer": "if (i != 5)"
+  },
+  {
+    "question": "How does a WHILE loop start in JavaScript?",
+    "options": [
+      "while (i <= 10)",
+      "while i = 1 to 10",
+      "while (i <= 10; i++)",
+      "while i <= 10 do"
+    ],
+    "answer": "while (i <= 10)"
+  },
+  {
+    "question": "How does a FOR loop start in JavaScript?",
+    "options": [
+      "for (i = 0; i <= 5; i++)",
+      "for (i <= 5; i++)",
+      "for i = 1 to 5",
+      "for (i = 0; i <= 5)"
+    ],
+    "answer": "for (i = 0; i <= 5; i++)"
+  },
+  {
+    "question": "How can you add a comment in a JavaScript?",
+    "options": [
+      "' This is a comment",
+      "// This is a comment",
+      "<!-- This is a comment -->",
+      "# This is a comment"
+    ],
+    "answer": "// This is a comment"
+  },
+  {
+    "question": "What is the correct way to write a JavaScript array?",
+    "options": [
+      "var colors = 1 = ('red'), 2 = ('green')",
+      "var colors = ['red', 'green', 'blue']",
+      "var colors = (1:'red', 2:'green')",
+      "var colors = 'red', 'green', 'blue'"
+    ],
+    "answer": "var colors = ['red', 'green', 'blue']"
+  },
+  {
+    "question": "How do you round the number 7.25, to the nearest integer in JavaScript?",
+    "options": [
+      "Math.round(7.25)",
+      "rnd(7.25)",
+      "Math.rnd(7.25)",
+      "round(7.25)"
+    ],
+    "answer": "Math.round(7.25)"
+  },
+  {
+    "question": "How do you find the number with the highest value of x and y in JavaScript?",
+    "options": [
+      "Math.max(x, y)",
+      "Math.ceil(x, y)",
+      "ceil(x, y)",
+      "top(x, y)"
+    ],
+    "answer": "Math.max(x, y)"
+  },
+  {
+    "question": "Which event occurs when the user clicks on an HTML element in JavaScript?",
+    "options": [
+      "onclick",
+      "onmouseclick",
+      "onchange",
+      "onmouseover"
+    ],
+    "answer": "onclick"
+  },
+  {
+    "question": "How do you declare a JavaScript variable?",
+    "options": [
+      "var carName;",
+      "variable carName;",
+      "v carName;",
+      "carName var;"
+    ],
+    "answer": "var carName;"
+  },
+  {
+    "question": "Which operator is used to assign a value to a variable in JavaScript?",
+    "options": [
+      "*",
+      "-",
+      "=",
+      "x"
+    ],
+    "answer": "="
+  },
+  {
+    "question": "What will the following code return: Boolean(10 > 9)?",
+    "options": [
+      "true",
+      "false",
+      "NaN",
+      "undefined"
+    ],
+    "answer": "true"
+  },
+  {
+    "question": "Is JavaScript case-sensitive?",
+    "options": [
+      "Yes",
+      "No",
+      "Depends on strict mode",
+      "Only for variable names"
+    ],
+    "answer": "Yes"
+  },
+  {
+    "question": "Which built-in method returns the character at a specified index in a JavaScript string?",
+    "options": [
+      "charAt()",
+      "getCharAt()",
+      "characterAt()",
+      "indexOf()"
+    ],
+    "answer": "charAt()"
+  },
+  {
+    "question": "Which array method removes the last element from an array and returns that element?",
+    "options": [
+      "pop()",
+      "push()",
+      "shift()",
+      "unshift()"
+    ],
+    "answer": "pop()"
+  },
+  {
+    "question": "Which array method adds one or more elements to the end of an array in JavaScript?",
+    "options": [
+      "push()",
+      "pop()",
+      "unshift()",
+      "shift()"
+    ],
+    "answer": "push()"
+  },
+  {
+    "question": "How do you convert a JSON string into a JavaScript object?",
+    "options": [
+      "JSON.parse()",
+      "JSON.stringify()",
+      "JSON.toObject()",
+      "Object.parse()"
+    ],
+    "answer": "JSON.parse()"
+  },
+  {
+    "question": "What is the difference between '==' and '===' in JavaScript?",
+    "options": [
+      "'==' checks value only, '===' checks both value and type",
+      "'===' checks value only, '==' checks both value and type",
+      "They do the exact same thing",
+      "None of the above"
+    ],
+    "answer": "'==' checks value only, '===' checks both value and type"
+  },
+  {
+    "question": "What is the value of 'typeof null' in JavaScript?",
+    "options": [
+      "'object'",
+      "'null'",
+      "'undefined'",
+      "'value'"
+    ],
+    "answer": "'object'"
+  },
+  {
+    "question": "Which keyword is used to declare block-scoped variables in JavaScript?",
+    "options": [
+      "let",
+      "var",
+      "block",
+      "scoped"
+    ],
+    "answer": "let"
+  },
+  {
+    "question": "Which keyword is used to declare a constant in JavaScript?",
+    "options": [
+      "const",
+      "constant",
+      "let",
+      "var"
+    ],
+    "answer": "const"
+  },
+  {
+    "question": "How do you write a conditional ternary operator in JavaScript?",
+    "options": [
+      "condition ? expr1 : expr2",
+      "condition ? expr1 else expr2",
+      "condition ? (expr1) : (expr2)",
+      "condition : expr1 ? expr2"
+    ],
+    "answer": "condition ? expr1 : expr2"
+  },
+  {
+    "question": "Which function allows executing code after a specified delay in JavaScript?",
+    "options": [
+      "setTimeout()",
+      "setInterval()",
+      "delay()",
+      "wait()"
+    ],
+    "answer": "setTimeout()"
+  },
+  {
+    "question": "What does DOM stand for?",
+    "options": [
+      "Document Object Model",
+      "Display Object Management",
+      "Document Oriented Model",
+      "Data Object Model"
+    ],
+    "answer": "Document Object Model"
+  },
+  {
+    "question": "How do you get an element by its ID in the DOM?",
+    "options": [
+      "document.getElementById()",
+      "document.querySelector()",
+      "document.getElementsById()",
+      "document.findId()"
+    ],
+    "answer": "document.getElementById()"
+  },
+  {
+    "question": "Which keyword refers to the object that is executing the current JavaScript function?",
+    "options": [
+      "this",
+      "self",
+      "parent",
+      "caller"
+    ],
+    "answer": "this"
+  },
+  {
+    "question": "Which array method creates a new array with all elements that pass a test?",
+    "options": [
+      "filter()",
+      "map()",
+      "forEach()",
+      "reduce()"
+    ],
+    "answer": "filter()"
+  },
+  {
+    "question": "Which array method applies a function against an accumulator and each element to reduce it to a single value?",
+    "options": [
+      "reduce()",
+      "map()",
+      "filter()",
+      "some()"
+    ],
+    "answer": "reduce()"
+  },
+  {
+    "question": "What is hoisting in JavaScript?",
+    "options": [
+      "Variables and function declarations are moved to the top of their scope before code execution",
+      "Loading scripts asynchronously",
+      "Creating objects dynamically",
+      "Adding listeners to elements"
+    ],
+    "answer": "Variables and function declarations are moved to the top of their scope before code execution"
+  },
+  {
+    "question": "Which keyword is used to define an asynchronous function in JavaScript?",
+    "options": [
+      "async",
+      "await",
+      "promise",
+      "defer"
+    ],
+    "answer": "async"
+  }
+]

@@ -1,0 +1,348 @@
+[
+  {
+    "question": "What does HTML stand for?",
+    "options": [
+      "Hyper Text Markup Language",
+      "Hyperlinks and Text Markup Language",
+      "Home Tool Markup Language",
+      "Hyper Tool Markup Language"
+    ],
+    "answer": "Hyper Text Markup Language"
+  },
+  {
+    "question": "Who is making the Web standards?",
+    "options": [
+      "The World Wide Web Consortium (W3C)",
+      "Microsoft",
+      "Google",
+      "Mozilla"
+    ],
+    "answer": "The World Wide Web Consortium (W3C)"
+  },
+  {
+    "question": "Choose the correct HTML element for the largest heading:",
+    "options": [
+      "<h1>",
+      "<heading>",
+      "<head>",
+      "<h6>"
+    ],
+    "answer": "<h1>"
+  },
+  {
+    "question": "What is the correct HTML element for inserting a line break?",
+    "options": [
+      "<br>",
+      "<break>",
+      "<lb>",
+      "<next>"
+    ],
+    "answer": "<br>"
+  },
+  {
+    "question": "What is the correct HTML for adding a background color?",
+    "options": [
+      "<body style='background-color:yellow;'>",
+      "<body bg='yellow'>",
+      "<background>yellow</background>",
+      "<body style='bg-color:yellow;'>"
+    ],
+    "answer": "<body style='background-color:yellow;'>"
+  },
+  {
+    "question": "Choose the correct HTML element to define important text:",
+    "options": [
+      "<strong>",
+      "<i>",
+      "<important>",
+      "<b>"
+    ],
+    "answer": "<strong>"
+  },
+  {
+    "question": "Choose the correct HTML element to define emphasized text:",
+    "options": [
+      "<em>",
+      "<i>",
+      "<italic>",
+      "<emp>"
+    ],
+    "answer": "<em>"
+  },
+  {
+    "question": "What is the correct HTML for creating a hyperlink?",
+    "options": [
+      "<a href='http://www.w3schools.com'>W3Schools</a>",
+      "<a url='http://www.w3schools.com'>W3Schools.com</a>",
+      "<a>http://www.w3schools.com</a>",
+      "<a name='http://www.w3schools.com'>W3Schools</a>"
+    ],
+    "answer": "<a href='http://www.w3schools.com'>W3Schools</a>"
+  },
+  {
+    "question": "Which character is used to indicate an end tag?",
+    "options": [
+      "/",
+      "<",
+      "*",
+      "^"
+    ],
+    "answer": "/"
+  },
+  {
+    "question": "How can you make a numbered list?",
+    "options": [
+      "<ol>",
+      "<ul>",
+      "<list>",
+      "<dl>"
+    ],
+    "answer": "<ol>"
+  },
+  {
+    "question": "How can you make a bulleted list?",
+    "options": [
+      "<ul>",
+      "<ol>",
+      "<list>",
+      "<dl>"
+    ],
+    "answer": "<ul>"
+  },
+  {
+    "question": "What is the correct HTML for making a checkbox?",
+    "options": [
+      "<input type='checkbox'>",
+      "<checkbox>",
+      "<input type='check'>",
+      "<check>"
+    ],
+    "answer": "<input type='checkbox'>"
+  },
+  {
+    "question": "What is the correct HTML for making a text input field?",
+    "options": [
+      "<input type='text'>",
+      "<input type='textfield'>",
+      "<textinput>",
+      "<input type='string'>"
+    ],
+    "answer": "<input type='text'>"
+  },
+  {
+    "question": "What is the correct HTML for making a drop-down list?",
+    "options": [
+      "<select>",
+      "<input type='list'>",
+      "<list>",
+      "<input type='dropdown'>"
+    ],
+    "answer": "<select>"
+  },
+  {
+    "question": "What is the correct HTML for making a text area (multi-line input)?",
+    "options": [
+      "<textarea>",
+      "<input type='textarea'>",
+      "<textbox>",
+      "<input type='textbox'>"
+    ],
+    "answer": "<textarea>"
+  },
+  {
+    "question": "What is the correct HTML for inserting an image?",
+    "options": [
+      "<img src='image.gif' alt='MyImage'>",
+      "<image src='image.gif' alt='MyImage'>",
+      "<img href='image.gif'>",
+      "<img alt='MyImage'>image.gif</img>"
+    ],
+    "answer": "<img src='image.gif' alt='MyImage'>"
+  },
+  {
+    "question": "An <iframe> is used to display a web page within a web page. True or False?",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": "True"
+  },
+  {
+    "question": "How can you insert a comment in HTML?",
+    "options": [
+      "<!-- This is a comment -->",
+      "// This is a comment",
+      "' This is a comment",
+      "/* This is a comment */"
+    ],
+    "answer": "<!-- This is a comment -->"
+  },
+  {
+    "question": "Which HTML element is used to define the title of a document?",
+    "options": [
+      "<title>",
+      "<head>",
+      "<meta>",
+      "<header>"
+    ],
+    "answer": "<title>"
+  },
+  {
+    "question": "Which attribute is used to specify that an input field must be filled out before submitting the form?",
+    "options": [
+      "required",
+      "validate",
+      "placeholder",
+      "necessary"
+    ],
+    "answer": "required"
+  },
+  {
+    "question": "Which HTML5 element is used to specify a footer for a document or section?",
+    "options": [
+      "<footer>",
+      "<bottom>",
+      "<section-footer>",
+      "<foot>"
+    ],
+    "answer": "<footer>"
+  },
+  {
+    "question": "Which HTML5 element is used to display a self-contained content piece, like a blog post?",
+    "options": [
+      "<article>",
+      "<section>",
+      "<aside>",
+      "<content>"
+    ],
+    "answer": "<article>"
+  },
+  {
+    "question": "What is the correct HTML5 element for playing video files?",
+    "options": [
+      "<video>",
+      "<media>",
+      "<movie>",
+      "<play-video>"
+    ],
+    "answer": "<video>"
+  },
+  {
+    "question": "What is the correct HTML5 element for playing audio files?",
+    "options": [
+      "<audio>",
+      "<sound>",
+      "<music>",
+      "<play-audio>"
+    ],
+    "answer": "<audio>"
+  },
+  {
+    "question": "Which HTML element is used to define semantic navigation links?",
+    "options": [
+      "<nav>",
+      "<navigation>",
+      "<menu>",
+      "<nav-links>"
+    ],
+    "answer": "<nav>"
+  },
+  {
+    "question": "Which HTML element is used to group header content?",
+    "options": [
+      "<header>",
+      "<head>",
+      "<header-section>",
+      "<top>"
+    ],
+    "answer": "<header>"
+  },
+  {
+    "question": "In HTML, block-level elements always start on a new line. True or False?",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": "True"
+  },
+  {
+    "question": "Which of the following is an inline element in HTML?",
+    "options": [
+      "<span>",
+      "<div>",
+      "<p>",
+      "<h1>"
+    ],
+    "answer": "<span>"
+  },
+  {
+    "question": "Which doctype declaration is correct for HTML5?",
+    "options": [
+      "<!DOCTYPE html>",
+      "<!DOCTYPE HTML5>",
+      "<!DOCTYPE HTML PUBLIC '-//W3C//DTD HTML 5.0//EN'>",
+      "<doctype html>"
+    ],
+    "answer": "<!DOCTYPE html>"
+  },
+  {
+    "question": "Which attribute is used to uniquely identify an element in HTML?",
+    "options": [
+      "id",
+      "class",
+      "name",
+      "key"
+    ],
+    "answer": "id"
+  },
+  {
+    "question": "Which attribute is used to define inline CSS styles?",
+    "options": [
+      "style",
+      "class",
+      "css",
+      "styles"
+    ],
+    "answer": "style"
+  },
+  {
+    "question": "Which HTML tag is used to define an internal style sheet?",
+    "options": [
+      "<style>",
+      "<css>",
+      "<script>",
+      "<link>"
+    ],
+    "answer": "<style>"
+  },
+  {
+    "question": "Which HTML tag is used to link an external style sheet?",
+    "options": [
+      "<link>",
+      "<style>",
+      "<stylesheet>",
+      "<css-link>"
+    ],
+    "answer": "<link>"
+  },
+  {
+    "question": "What does target='_blank' do in an anchor tag?",
+    "options": [
+      "Opens the linked document in a new window or tab",
+      "Opens the linked document in the same frame",
+      "Opens the linked document in the parent frame",
+      "None of the above"
+    ],
+    "answer": "Opens the linked document in a new window or tab"
+  },
+  {
+    "question": "Which tag is used to create a table row in HTML?",
+    "options": [
+      "<tr>",
+      "<td>",
+      "<th>",
+      "<row>"
+    ],
+    "answer": "<tr>"
+  }
+]

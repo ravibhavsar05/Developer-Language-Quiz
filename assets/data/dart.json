@@ -1,0 +1,352 @@
+[
+  {
+    "question": "What is Dart primarily used for?",
+    "options": [
+      "Building client applications, such as Flutter apps",
+      "System programming",
+      "Web database management",
+      "Kernel development"
+    ],
+    "answer": "Building client applications, such as Flutter apps"
+  },
+  {
+    "question": "Who developed the Dart programming language?",
+    "options": [
+      "Google",
+      "Microsoft",
+      "Apple",
+      "Oracle"
+    ],
+    "answer": "Google"
+  },
+  {
+    "question": "Which statement is the entry point of every Dart program?",
+    "options": [
+      "void main()",
+      "void start()",
+      "int main()",
+      "runApp()"
+    ],
+    "answer": "void main()"
+  },
+  {
+    "question": "Which keyword is used to declare a variable whose value is determined at compile-time?",
+    "options": [
+      "const",
+      "final",
+      "var",
+      "let"
+    ],
+    "answer": "const"
+  },
+  {
+    "question": "What is the difference between 'final' and 'const' in Dart?",
+    "options": [
+      "'final' is runtime constant, 'const' is compile-time constant",
+      "'const' is runtime constant, 'final' is compile-time constant",
+      "They are identical in every way",
+      "None of the above"
+    ],
+    "answer": "'final' is runtime constant, 'const' is compile-time constant"
+  },
+  {
+    "question": "Which keyword is used to declare a variable that can be initialized later but once set, cannot be changed?",
+    "options": [
+      "final",
+      "const",
+      "late",
+      "var"
+    ],
+    "answer": "final"
+  },
+  {
+    "question": "Does Dart support multi-threading directly in a shared-memory model?",
+    "options": [
+      "No, Dart code runs in Isolates which do not share memory",
+      "Yes, using standard threads",
+      "Yes, using raw pointers",
+      "No, Dart is strictly single-threaded with no concurrency"
+    ],
+    "answer": "No, Dart code runs in Isolates which do not share memory"
+  },
+  {
+    "question": "Which keyword is used to indicate that a variable can be null in Dart?",
+    "options": [
+      "No keyword, append ? to the type",
+      "null",
+      "nullable",
+      "void"
+    ],
+    "answer": "No keyword, append ? to the type"
+  },
+  {
+    "question": "What is the null-assertion operator in Dart?",
+    "options": [
+      "!",
+      "?",
+      "??",
+      "??="
+    ],
+    "answer": "!"
+  },
+  {
+    "question": "What is the null-aware coalescing operator in Dart?",
+    "options": [
+      "??",
+      "?.",
+      "!",
+      "??="
+    ],
+    "answer": "??"
+  },
+  {
+    "question": "How do you declare a private class member in Dart?",
+    "options": [
+      "Prefix the name with an underscore (_)",
+      "Use the 'private' keyword",
+      "Use the 'protected' keyword",
+      "Declare it inside a private block"
+    ],
+    "answer": "Prefix the name with an underscore (_)"
+  },
+  {
+    "question": "Which keyword is used to reuse a class's code in multiple class hierarchies (mixins) in Dart?",
+    "options": [
+      "with",
+      "implements",
+      "extends",
+      "mixin"
+    ],
+    "answer": "with"
+  },
+  {
+    "question": "Which keyword is used to define a mixin in Dart?",
+    "options": [
+      "mixin",
+      "class",
+      "with",
+      "interface"
+    ],
+    "answer": "mixin"
+  },
+  {
+    "question": "Which class represents a sequence of asynchronous events in Dart?",
+    "options": [
+      "Stream",
+      "Future",
+      "Iterable",
+      "AsyncSequence"
+    ],
+    "answer": "Stream"
+  },
+  {
+    "question": "Which class represents a single asynchronous computation in Dart?",
+    "options": [
+      "Future",
+      "Stream",
+      "Promise",
+      "Task"
+    ],
+    "answer": "Future"
+  },
+  {
+    "question": "Which keyword is used to await a Future inside an async function?",
+    "options": [
+      "await",
+      "async",
+      "then",
+      "yield"
+    ],
+    "answer": "await"
+  },
+  {
+    "question": "Which keyword is used to return values in an asynchronous generator function returning a Stream?",
+    "options": [
+      "yield",
+      "return",
+      "await",
+      "async"
+    ],
+    "answer": "yield"
+  },
+  {
+    "question": "Which collection in Dart represents an unordered collection of unique items?",
+    "options": [
+      "Set",
+      "List",
+      "Map",
+      "Queue"
+    ],
+    "answer": "Set"
+  },
+  {
+    "question": "Which keyword is used to define an abstract class in Dart?",
+    "options": [
+      "abstract",
+      "interface",
+      "virtual",
+      "class"
+    ],
+    "answer": "abstract"
+  },
+  {
+    "question": "Dart uses which tool to compile and run code?",
+    "options": [
+      "Dart SDK",
+      "Java Virtual Machine",
+      "NodeJS",
+      "LLVM compiler compiler"
+    ],
+    "answer": "Dart SDK"
+  },
+  {
+    "question": "What is sound null safety in Dart?",
+    "options": [
+      "A compiler feature ensuring that non-nullable variables cannot contain null values",
+      "A package for encrypting null variables",
+      "A way to disable compiler warnings",
+      "None of the above"
+    ],
+    "answer": "A compiler feature ensuring that non-nullable variables cannot contain null values"
+  },
+  {
+    "question": "How do you define a constructor that initializes final fields before the constructor body runs?",
+    "options": [
+      "Use an initializer list",
+      "Use a factory constructor",
+      "Use a redirecting constructor",
+      "Use a static block"
+    ],
+    "answer": "Use an initializer list"
+  },
+  {
+    "question": "Which keyword is used to define a constructor that doesn't always create a new instance of its class?",
+    "options": [
+      "factory",
+      "new",
+      "static",
+      "const"
+    ],
+    "answer": "factory"
+  },
+  {
+    "question": "Which operator is used to cast an object to a specific type in Dart?",
+    "options": [
+      "as",
+      "is",
+      "cast",
+      "type"
+    ],
+    "answer": "as"
+  },
+  {
+    "question": "Which operator is used to check if an object is of a specific type in Dart?",
+    "options": [
+      "is",
+      "as",
+      "typeof",
+      "instanceof"
+    ],
+    "answer": "is"
+  },
+  {
+    "question": "What does the cascade operator (..) do in Dart?",
+    "options": [
+      "Allows you to perform a sequence of operations on the same object",
+      "Clears the object memory",
+      "Appends lists together",
+      "Awaits multiple futures concurrently"
+    ],
+    "answer": "Allows you to perform a sequence of operations on the same object"
+  },
+  {
+    "question": "Which built-in type represents a collection of key-value pairs in Dart?",
+    "options": [
+      "Map",
+      "Dictionary",
+      "HashMap",
+      "Set"
+    ],
+    "answer": "Map"
+  },
+  {
+    "question": "What is the return type of a function that does not return any value in Dart?",
+    "options": [
+      "void",
+      "Null",
+      "None",
+      "double"
+    ],
+    "answer": "void"
+  },
+  {
+    "question": "Which function is used to output messages to the console in Dart?",
+    "options": [
+      "print()",
+      "console.log()",
+      "System.out.println()",
+      "printf()"
+    ],
+    "answer": "print()"
+  },
+  {
+    "question": "How do you write a single-line string interpolation in Dart?",
+    "options": [
+      "'Hello $name'",
+      "'Hello ${name}'",
+      "Both 'Hello $name' and 'Hello ${name}' are correct",
+      "None of the above"
+    ],
+    "answer": "Both 'Hello $name' and 'Hello ${name}' are correct"
+  },
+  {
+    "question": "How do you make a parameter optional but named in a Dart function?",
+    "options": [
+      "Wrap it in curly braces {}",
+      "Wrap it in square brackets []",
+      "Use the 'optional' keyword",
+      "Use the 'named' keyword"
+    ],
+    "answer": "Wrap it in curly braces {}"
+  },
+  {
+    "question": "How do you make a parameter optional and positional in a Dart function?",
+    "options": [
+      "Wrap it in square brackets []",
+      "Wrap it in curly braces {}",
+      "Use the 'optional' keyword",
+      "Use the 'positional' keyword"
+    ],
+    "answer": "Wrap it in square brackets []"
+  },
+  {
+    "question": "Which keyword is used to declare a variable that is initialized on its first access?",
+    "options": [
+      "late",
+      "deferred",
+      "lazy",
+      "init"
+    ],
+    "answer": "late"
+  },
+  {
+    "question": "Which Dart tool is used to format Dart code?",
+    "options": [
+      "dart format",
+      "dart lint",
+      "dart compile",
+      "dart doc"
+    ],
+    "answer": "dart format"
+  },
+  {
+    "question": "How do you declare a list of integers in Dart?",
+    "options": [
+      "List<int> list = [];",
+      "int[] list = [];",
+      "List[int] list = [];",
+      "Array<int> list = [];"
+    ],
+    "answer": "List<int> list = [];"
+  }
+]

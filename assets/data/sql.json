@@ -1,0 +1,350 @@
+[
+  {
+    "question": "What does SQL stand for?",
+    "options": [
+      "Structured Query Language",
+      "Strong Query Language",
+      "Structured Question Language",
+      "Simple Query Language"
+    ],
+    "answer": "Structured Query Language"
+  },
+  {
+    "question": "Which SQL statement is used to extract data from a database?",
+    "options": [
+      "SELECT",
+      "EXTRACT",
+      "GET",
+      "OPEN"
+    ],
+    "answer": "SELECT"
+  },
+  {
+    "question": "Which SQL statement is used to update data in a database?",
+    "options": [
+      "UPDATE",
+      "SAVE",
+      "MODIFY",
+      "ALTER"
+    ],
+    "answer": "UPDATE"
+  },
+  {
+    "question": "Which SQL statement is used to delete data from a database?",
+    "options": [
+      "DELETE",
+      "REMOVE",
+      "DROP",
+      "TRUNCATE"
+    ],
+    "answer": "DELETE"
+  },
+  {
+    "question": "Which SQL statement is used to insert new data into a database?",
+    "options": [
+      "INSERT INTO",
+      "ADD NEW",
+      "INSERT RECORD",
+      "ADD RECORD"
+    ],
+    "answer": "INSERT INTO"
+  },
+  {
+    "question": "With SQL, how do you select a column named 'FirstName' from a table named 'Persons'?",
+    "options": [
+      "SELECT FirstName FROM Persons",
+      "SELECT Persons.FirstName",
+      "EXTRACT FirstName FROM Persons",
+      "GET FirstName FROM Persons"
+    ],
+    "answer": "SELECT FirstName FROM Persons"
+  },
+  {
+    "question": "With SQL, how do you select all the columns from a table named 'Persons'?",
+    "options": [
+      "SELECT * FROM Persons",
+      "SELECT Persons",
+      "SELECT [all] FROM Persons",
+      "SELECT Columns FROM Persons"
+    ],
+    "answer": "SELECT * FROM Persons"
+  },
+  {
+    "question": "With SQL, how do you select all the records from a table named 'Persons' where the value of the column 'FirstName' is 'Peter'?",
+    "options": [
+      "SELECT * FROM Persons WHERE FirstName='Peter'",
+      "SELECT [all] FROM Persons WHERE FirstName LIKE 'Peter'",
+      "SELECT * FROM Persons WHERE FirstName LIKE '%Peter%'",
+      "SELECT * FROM Persons WHERE FirstName = Peter"
+    ],
+    "answer": "SELECT * FROM Persons WHERE FirstName='Peter'"
+  },
+  {
+    "question": "With SQL, how do you select all the records from a table named 'Persons' where the value of the column 'FirstName' starts with an 'a'?",
+    "options": [
+      "SELECT * FROM Persons WHERE FirstName LIKE 'a%'",
+      "SELECT * FROM Persons WHERE FirstName LIKE '%a'",
+      "SELECT * FROM Persons WHERE FirstName = 'a'",
+      "SELECT * FROM Persons WHERE FirstName LIKE '%a%'"
+    ],
+    "answer": "SELECT * FROM Persons WHERE FirstName LIKE 'a%'"
+  },
+  {
+    "question": "The OR operator displays a record if ANY conditions listed are true. The AND operator displays a record if ALL conditions listed are true. True or False?",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": "True"
+  },
+  {
+    "question": "With SQL, how do you select all the records from a table named 'Persons' where the 'FirstName' is 'Peter' and the 'LastName' is 'Jackson'?",
+    "options": [
+      "SELECT * FROM Persons WHERE FirstName='Peter' AND LastName='Jackson'",
+      "SELECT * FROM Persons WHERE FirstName='Peter' OR LastName='Jackson'",
+      "SELECT FirstName='Peter', LastName='Jackson' FROM Persons",
+      "SELECT * FROM Persons WHERE FirstName LIKE 'Peter' & LastName LIKE 'Jackson'"
+    ],
+    "answer": "SELECT * FROM Persons WHERE FirstName='Peter' AND LastName='Jackson'"
+  },
+  {
+    "question": "With SQL, how do you select all the records from a table named 'Persons' sorted descending by 'FirstName'?",
+    "options": [
+      "SELECT * FROM Persons ORDER BY FirstName DESC",
+      "SELECT * FROM Persons SORT BY FirstName DESC",
+      "SELECT * FROM Persons ORDER BY FirstName ASC",
+      "SELECT * FROM Persons SORT DESC 'FirstName'"
+    ],
+    "answer": "SELECT * FROM Persons ORDER BY FirstName DESC"
+  },
+  {
+    "question": "How can you insert a new record into the 'Persons' table?",
+    "options": [
+      "INSERT INTO Persons VALUES ('Jimmy', 'Jackson')",
+      "INSERT ('Jimmy', 'Jackson') INTO Persons",
+      "INSERT VALUES ('Jimmy', 'Jackson') INTO Persons",
+      "ADD RECORD TO Persons VALUES ('Jimmy', 'Jackson')"
+    ],
+    "answer": "INSERT INTO Persons VALUES ('Jimmy', 'Jackson')"
+  },
+  {
+    "question": "How can you change 'Hansen' into 'Nilsen' in the 'LastName' column in the Persons table?",
+    "options": [
+      "UPDATE Persons SET LastName='Nilsen' WHERE LastName='Hansen'",
+      "MODIFY Persons SET LastName='Nilsen' WHERE LastName='Hansen'",
+      "UPDATE Persons SET LastName='Hansen' WHERE LastName='Nilsen'",
+      "UPDATE Persons VALUES LastName='Nilsen' WHERE LastName='Hansen'"
+    ],
+    "answer": "UPDATE Persons SET LastName='Nilsen' WHERE LastName='Hansen'"
+  },
+  {
+    "question": "How can you delete the records where 'FirstName' is 'Peter' in the Persons Table?",
+    "options": [
+      "DELETE FROM Persons WHERE FirstName = 'Peter'",
+      "DELETE FirstName = 'Peter' FROM Persons",
+      "REMOVE FROM Persons WHERE FirstName = 'Peter'",
+      "DELETE * FROM Persons WHERE FirstName = 'Peter'"
+    ],
+    "answer": "DELETE FROM Persons WHERE FirstName = 'Peter'"
+  },
+  {
+    "question": "How can you return the number of records in the 'Persons' table?",
+    "options": [
+      "SELECT COUNT(*) FROM Persons",
+      "SELECT SUM(*) FROM Persons",
+      "SELECT COLUMNS(*) FROM Persons",
+      "SELECT COUNT(Columns) FROM Persons"
+    ],
+    "answer": "SELECT COUNT(*) FROM Persons"
+  },
+  {
+    "question": "What is the most common type of JOIN in SQL?",
+    "options": [
+      "INNER JOIN",
+      "LEFT JOIN",
+      "RIGHT JOIN",
+      "FULL JOIN"
+    ],
+    "answer": "INNER JOIN"
+  },
+  {
+    "question": "Which SQL keyword is used to retrieve only unique values?",
+    "options": [
+      "DISTINCT",
+      "UNIQUE",
+      "DIFFERENT",
+      "SELECT UNIQUE"
+    ],
+    "answer": "DISTINCT"
+  },
+  {
+    "question": "Which SQL constraint uniquely identifies each record in a database table?",
+    "options": [
+      "PRIMARY KEY",
+      "FOREIGN KEY",
+      "UNIQUE",
+      "NOT NULL"
+    ],
+    "answer": "PRIMARY KEY"
+  },
+  {
+    "question": "Which SQL constraint is a key used to link two tables together?",
+    "options": [
+      "FOREIGN KEY",
+      "PRIMARY KEY",
+      "UNIQUE",
+      "LINKED KEY"
+    ],
+    "answer": "FOREIGN KEY"
+  },
+  {
+    "question": "Which SQL function is used to find the average value of a numeric column?",
+    "options": [
+      "AVG()",
+      "AVERAGE()",
+      "SUM()",
+      "MEAN()"
+    ],
+    "answer": "AVG()"
+  },
+  {
+    "question": "Which operator is used to search for a specified pattern in a column?",
+    "options": [
+      "LIKE",
+      "GET",
+      "MATCH",
+      "FIND"
+    ],
+    "answer": "LIKE"
+  },
+  {
+    "question": "What SQL statement is used to create a database table?",
+    "options": [
+      "CREATE TABLE",
+      "MAKE TABLE",
+      "NEW TABLE",
+      "CREATE DATABASE TABLE"
+    ],
+    "answer": "CREATE TABLE"
+  },
+  {
+    "question": "Which clause is used to filter group results after grouping with GROUP BY?",
+    "options": [
+      "HAVING",
+      "WHERE",
+      "FILTER",
+      "LIMIT"
+    ],
+    "answer": "HAVING"
+  },
+  {
+    "question": "Which operator is used to select values within a range?",
+    "options": [
+      "BETWEEN",
+      "RANGE",
+      "IN",
+      "WITHIN"
+    ],
+    "answer": "BETWEEN"
+  },
+  {
+    "question": "Which constraint ensures that a column cannot have a NULL value?",
+    "options": [
+      "NOT NULL",
+      "UNIQUE",
+      "PRIMARY KEY",
+      "DEFAULT"
+    ],
+    "answer": "NOT NULL"
+  },
+  {
+    "question": "Which SQL statement is used to delete a table from a database?",
+    "options": [
+      "DROP TABLE",
+      "DELETE TABLE",
+      "REMOVE TABLE",
+      "TRUNCATE TABLE"
+    ],
+    "answer": "DROP TABLE"
+  },
+  {
+    "question": "What is the difference between DELETE and TRUNCATE statements?",
+    "options": [
+      "DELETE is a DML command that can be rolled back; TRUNCATE is a DDL command and cannot be rolled back",
+      "TRUNCATE deletes only specific rows; DELETE deletes the entire table data",
+      "DELETE removes the table definition; TRUNCATE does not",
+      "There is no difference"
+    ],
+    "answer": "DELETE is a DML command that can be rolled back; TRUNCATE is a DDL command and cannot be rolled back"
+  },
+  {
+    "question": "Which JOIN returns all records from the left table, and the matched records from the right table?",
+    "options": [
+      "LEFT JOIN",
+      "RIGHT JOIN",
+      "INNER JOIN",
+      "CROSS JOIN"
+    ],
+    "answer": "LEFT JOIN"
+  },
+  {
+    "question": "Which SQL function is used to calculate the sum of a numeric column?",
+    "options": [
+      "SUM()",
+      "ADD()",
+      "TOTAL()",
+      "COUNT()"
+    ],
+    "answer": "SUM()"
+  },
+  {
+    "question": "How can you select all records where the City is NOT 'Paris'?",
+    "options": [
+      "SELECT * FROM Customers WHERE City != 'Paris'",
+      "SELECT * FROM Customers WHERE City <> 'Paris'",
+      "Both SELECT * FROM Customers WHERE City != 'Paris' and SELECT * FROM Customers WHERE City <> 'Paris' are correct",
+      "None of the above"
+    ],
+    "answer": "Both SELECT * FROM Customers WHERE City != 'Paris' and SELECT * FROM Customers WHERE City <> 'Paris' are correct"
+  },
+  {
+    "question": "Which SQL keyword is used to specify the number of records to return?",
+    "options": [
+      "LIMIT",
+      "MAX",
+      "TOP",
+      "Both LIMIT and TOP are correct depending on database system"
+    ],
+    "answer": "Both LIMIT and TOP are correct depending on database system"
+  },
+  {
+    "question": "How do you add a column named 'Birthday' of type DATE to an existing table named 'Employees'?",
+    "options": [
+      "ALTER TABLE Employees ADD Birthday DATE;",
+      "ALTER TABLE Employees ADD COLUMN Birthday DATE;",
+      "UPDATE TABLE Employees ADD Birthday DATE;",
+      "MODIFY TABLE Employees ADD Birthday DATE;"
+    ],
+    "answer": "ALTER TABLE Employees ADD Birthday DATE;"
+  },
+  {
+    "question": "Which wildcard character represents zero, one, or multiple characters in SQL (standard)?",
+    "options": [
+      "%",
+      "_",
+      "*",
+      "?"
+    ],
+    "answer": "%"
+  },
+  {
+    "question": "Which wildcard character represents a single character in SQL?",
+    "options": [
+      "_",
+      "%",
+      "?",
+      "*"
+    ],
+    "answer": "_"
+  }
+]
